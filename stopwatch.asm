@@ -1,6 +1,5 @@
 ; =====================================================================
-; NASM STOPWATCH - CS310 Final Project
-; Authors: ____________ and ____________
+; NASM STOPWATCH - CS301 Computer Organization - Final Project
 ; Menu-driven stopwatch for x86-64 Linux (NASM). Type 1-6 + Enter to
 ; Start, Pause, Resume, Lap, Stop or Exit. The clock is read only when
 ; a command is entered (no live display).
