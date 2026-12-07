@@ -5,7 +5,7 @@ The program is `stopwatch.asm`. Below is the original project prompt, kept as a 
 ---
 
 NASM Assembly Stopwatch
-You are helping me and my project partner develop our final project for CS310, an undergraduate computer science course covering computer organization and assembly language.
+You are helping me and my project partner develop our final project for CS301, an undergraduate computer science course covering computer organization and assembly language.
 We have decided to create a terminal-based stopwatch written entirely in x86-64 assembly using NASM syntax.
 Your responsibility is to help us research, plan, implement, test, debug, and understand this program.
 Our professor allows us to use AI and publicly available code as references, but explicitly requires us to study and understand the program ourselves.
